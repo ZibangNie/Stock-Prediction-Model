@@ -4,7 +4,7 @@
     </a>
 </p>
 <p align="center">
-  <a href="https://github.com/huseinzol05/Stock-Prediction-Models/blob/master/LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-Apache--License--2.0-yellow.svg"></a>
+  <a href="https://github.com/huseinzol05/Stock-Prediction-Models/blob/master/LICENSE"><img alt="Apache License 2.0" src="https://img.shields.io/badge/License-Apache--License--2.0-yellow.svg"></a>
   <a href="#"><img src="https://img.shields.io/badge/deeplearning-30--models-success.svg"></a>
   <a href="#"><img src="https://img.shields.io/badge/agent-23--models-success.svg"></a>
 </p>
@@ -12,6 +12,11 @@
 ---
 
 **Stock-Prediction-Models**, Gathers machine learning and deep learning models for Stock forecasting, included trading bots and simulations.
+
+> [!NOTE]
+> This copy of [huseinzol05/Stock-Prediction-Models](https://github.com/huseinzol05/Stock-Prediction-Models) includes a compatibility fix for the [moving-average example](agent/2.moving-average-agent.ipynb). Open it in Jupyter with `agent/` as the working directory so it can read [the sample CSV](dataset/GOOG-year.csv). The example uses NumPy, pandas, Matplotlib and seaborn.
+>
+> Restart the kernel and run the cells in order to refresh the archived output. The updated cells write the signal column in one operation, process the entire input and record only completed events. The saved figure predates these changes.
 
 ## Table of contents
   * [Models](#models)
@@ -103,7 +108,7 @@
 
 ### [Tensorflow-js](stock-forecasting-js)
 
-I code [LSTM Recurrent Neural Network](deep-learning/1.lstm.ipynb) and [Simple signal rolling agent](agent/simple-agent.ipynb) inside Tensorflow JS, you can try it here, [huseinhouse.com/stock-forecasting-js](https://huseinhouse.com/stock-forecasting-js/), you can download any historical CSV and upload dynamically.
+I code [LSTM Recurrent Neural Network](deep-learning/1.lstm.ipynb) and [Simple signal rolling agent](agent/3.signal-rolling-agent.ipynb) inside Tensorflow JS, you can try it here, [huseinhouse.com/stock-forecasting-js](https://huseinhouse.com/stock-forecasting-js/), you can download any historical CSV and upload dynamically.
 
 ### [Misc](misc)
 
@@ -173,7 +178,7 @@ I code [LSTM Recurrent Neural Network](deep-learning/1.lstm.ipynb) and [Simple s
 
 <img src="output-agent/actor-critic.png" width="70%" align="">
 
-15. Actor-critic Duel agent, [actor-critic-duel-agent.ipynb](agent/14.actor-critic-duel-agent.ipynb)
+15. Actor-critic Duel agent, [actor-critic-duel-agent.ipynb](agent/15.actor-critic-duel-agent.ipynb)
 
 <img src="output-agent/actor-critic-duel.png" width="70%" align="">
 
